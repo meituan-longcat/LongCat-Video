@@ -68,10 +68,10 @@ class PromptEnhancerMiniMaxTest(unittest.TestCase):
         self.assertEqual(result, "enhanced prompt")
         self.assertEqual(client.completions.calls[0]["model"], "MiniMax-M2.7")
 
-    def test_recommended_text_models_are_flash_then_m3(self):
+    def test_recommended_text_models(self):
         self.assertEqual(
             prompt_enhancer.MINIMAX_TEXT_MODEL_IDS,
-            ("MiniMax-M3.1-Flash", "MiniMax-M3"),
+            ("MiniMax-M3.1-Flash", "MiniMax-M3", "MiniMax-M4"),
         )
 
     def assert_text_request(self, environment, expected_model, expected_url):
@@ -128,7 +128,7 @@ class PromptEnhancerMiniMaxTest(unittest.TestCase):
 
     def test_text_request_preserves_explicit_models_in_both_regions(self):
         for region, base_url in prompt_enhancer.MINIMAX_ENDPOINTS.items():
-            for model in ("MiniMax-M3.1-Flash", "MiniMax-M3", "MiniMax-M2.7", "custom-model"):
+            for model in ("MiniMax-M3.1-Flash", "MiniMax-M3", "MiniMax-M4", "MiniMax-M2.7", "custom-model"):
                 with self.subTest(region=region, model=model):
                     self.assert_text_request({
                         "MINIMAX_REGION": region, "MINIMAX_TEXT_MODEL": model,

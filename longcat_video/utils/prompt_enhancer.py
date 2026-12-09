@@ -35,7 +35,7 @@ MINIMAX_ENDPOINTS = {
     "global_en": "https://api.minimax.io/v1",
     "cn_zh": "https://api.minimaxi.com/v1",
 }
-MINIMAX_TEXT_MODEL_IDS = ("MiniMax-M3.1-Flash", "MiniMax-M3")
+MINIMAX_TEXT_MODEL_IDS = ("MiniMax-M3.1-Flash", "MiniMax-M3", "MiniMax-M4")
 MINIMAX_IMAGE_MODEL_IDS = MINIMAX_TEXT_MODEL_IDS
 MINIMAX_TEXT_MODEL = MINIMAX_TEXT_MODEL_IDS[0]
 MINIMAX_IMAGE_MODEL = MINIMAX_IMAGE_MODEL_IDS[0]
