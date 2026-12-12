@@ -9,7 +9,7 @@ from openai import OpenAI
 
 def compress_image(image_path, max_size_kb=500, quality=85):
     img = Image.open(image_path)
-    if img.mode == 'RGBA':
+    if img.mode in ('P', 'LA', 'RGBA'):
         img = img.convert('RGB')
     
     img_bytes = io.BytesIO()
