@@ -4,7 +4,6 @@ scipy==1.15.3
 soundfile==0.13.1
 soxr==0.5.0.post1
 librosa==0.11.0
-libsndfile1==0.0.1
 sympy==1.13.1
 audio-separator==0.30.2
 pyloudnorm==0.1.1
@@ -12,7 +11,6 @@ nvidia-ml-py==13.580.65
 tzdata==2025.2
 onnx==1.18.0
 onnxruntime-gpu==1.20.2
-tritonserverclient==0.0.6
 openai==1.75.0
 numpy==1.26.4
 cffi==2.0.0
